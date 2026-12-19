@@ -1,0 +1,851 @@
+JEZIKOVNE RAZLIKE
+=====================
+
+Spodaj so jezikovne razlike od različice do naslednje različice.
+
+
+================================
+2026/09: Version 2.7.4-Beta2
+================================
+/htdocs/modules/profile/language/english/admin.php
+- added define('_PROFILE_AM_DELETE_FAILED', 'Deleting %s failed; the account was not removed');
+
+/htdocs/modules/system/language/english/admin/preferences.php
+- added define('_MD_AM_TWOFACTORMODE', 'Two-factor authentication');
+- added define('_MD_AM_TWOFACTORMODEDSC', 'Off pauses every second-factor challenge while keeping each member\'s enrolment. Optional lets members enrol an authenticator app or e-mail codes, and challenges members who have enrolled.');
+- added define('_MD_AM_TWOFACTORMODE_OFF', 'Off (paused)');
+- added define('_MD_AM_TWOFACTORMODE_OPTIONAL', 'Optional');
+
+/htdocs/language/english/user2fa.php (new file)
+- added define('_US_2FA_HTTP_LOGIN', 'This popup cannot complete a two-factor login over HTTP because your password would be sent without encryption. Use the site login instead, or ask the administrator to enable HTTPS for the site.');
+- added define('_US_2FA_TITLE', 'Second step');
+- added define('_US_2FA_PROMPT', 'Enter the code from your authenticator app');
+- added define('_US_2FA_CODE', 'Authenticator code');
+- added define('_US_2FA_PROMPT_EMAIL', 'We sent a six-digit code to %s. Enter it below.');
+- added define('_US_2FA_CODE_EMAIL', 'Code from your e-mail');
+- added define('_US_2FA_SEND', 'Send a new code');
+- added define('_US_2FA_SENT', 'A new code was sent to %s. It is valid for ten minutes.');
+- added define('_US_2FA_SEND_WAIT', 'A code was sent less than a minute ago. Check your inbox and spam folder before requesting another one.');
+- added define('_US_2FA_SEND_FAILED', 'The code could not be sent right now. Try again in a moment, or use a recovery code.');
+- added define('_US_2FA_EMAIL_SUBJECT', '%s: your sign-in code');
+- added define('_US_2FA_EMAIL_BODY', 'Your sign-in code for %s is:\n\n%s\n\nIt is valid for %d minutes and works once. If you did not request it, ignore this message and consider changing your password.');
+- added define('_US_2FA_RECOVERY', 'Use a recovery code instead');
+- added define('_US_2FA_RECOVERY_HINT', 'Each recovery code works once. Using one sends you an e-mail.');
+- added define('_US_2FA_SUBMIT', 'Continue');
+- added define('_US_2FA_STARTAGAIN', 'This sign-in has expired or was interrupted. Please start again.');
+- added define('_US_2FA_BACKTOLOGIN', 'Back to the login form');
+- added define('_US_2FA_BADCODE', 'That code was not accepted.');
+- added define('_US_2FA_LOCKED', 'Too many attempts. The second step is locked for fifteen minutes; a recovery code still works.');
+- added define('_US_2FA_UNAVAILABLE', 'The second step is not available right now. A recovery code still works, or contact the site administrator.');
+- added define('_US_2FA_REQUIRED', 'This account has two-factor authentication enabled. Please sign in through the site\'s login page.');
+- added define('_US_2FA_LOCKED_MAIL_SUBJECT', '%s: second step locked');
+- added define('_US_2FA_LOCKED_MAIL_BODY', 'Five wrong second-step codes were entered for your account at %s from %s. The second step is locked for fifteen minutes. If this was not you, change your password.');
+- added define('_US_2FA_RECOVERY_MAIL_SUBJECT', '%s: a recovery code was used');
+- added define('_US_2FA_RECOVERY_MAIL_BODY', 'A recovery code was used to sign in to your account at %s from %s. That code no longer works. If this was not you, change your password and reset your recovery codes.');
+
+/htdocs/language/english/user2famanage.php (new file)
+- added define('_US_2FAM_TITLE', 'Two-factor authentication');
+- added define('_US_2FAM_PASSWORD', 'Your current password');
+- added define('_US_2FAM_ENABLE', 'Set up an authenticator');
+- added define('_US_2FAM_CONFIRM', 'Confirm authenticator');
+- added define('_US_2FAM_CHOOSE', 'Choose how you want to receive your second step: an authenticator app, or a code by e-mail.');
+- added define('_US_2FAM_ENABLE_EMAIL', 'Use e-mail codes');
+- added define('_US_2FAM_EMAIL_HELP', 'E-mail codes: a six-digit code is sent to %s each time you sign in. Less secure than an authenticator app, because anyone who can read your e-mail can pass this step.');
+- added define('_US_2FAM_EMAIL_STEP', 'We sent a six-digit code to %s. Enter it below to confirm. It is valid for ten minutes.');
+- added define('_US_2FAM_CONFIRM_EMAIL', 'Confirm e-mail codes');
+- added define('_US_2FAM_CODE_HELP_EMAIL', 'The six-digit code from the e-mail we just sent you.');
+- added define('_US_2FAM_ENABLED_EMAIL', 'E-mail codes are enrolled. To make a change, enter your current password and the code we e-mail you, or a recovery code. Use the button below to request a code.');
+- added define('_US_2FAM_SEND', 'Send me a code');
+- added define('_US_2FAM_MANUAL', 'Manual setup key');
+- added define('_US_2FAM_SCAN', 'QR code for your authenticator app');
+- added define('_US_2FAM_STEP_APP', 'You need an authenticator: any app or password manager that generates time-based one-time codes (TOTP) will work, on your phone or computer. If you do not have one yet, install one of your choice first (e.g. Google Authenticator, Microsoft Authenticator, Aegis or FreeOTP).');
+- added define('_US_2FAM_STEP_ADD', 'In the app, add an account: scan this QR code, or choose manual entry and type the setup key shown below it.');
+- added define('_US_2FAM_STEP_CODE', 'The app now shows a six-digit code that changes every 30 seconds. Type the code it shows right now into the field below and confirm.');
+- added define('_US_2FAM_CODE_HELP', 'The six-digit code your authenticator app shows right now.');
+- added define('_US_2FAM_HTTP', 'This connection uses plain HTTP. Your password, session, authenticator setup key and recovery codes can be intercepted. Use HTTPS whenever possible.');
+- added define('_US_2FAM_CODES', 'Save these recovery codes now');
+- added define('_US_2FAM_CODES_HELP', 'Each code works once. These codes will not be displayed again. Keep them somewhere safe, separate from this account.');
+- added define('_US_2FAM_DISABLE', 'Disable two-factor authentication');
+- added define('_US_2FAM_REGENERATE', 'Replace recovery codes');
+- added define('_US_2FAM_ENABLED', 'An authenticator is enrolled. Enter your current password and an authenticator or recovery code to make a change.');
+- added define('_US_2FAM_DISABLED', 'Two-factor authentication is disabled.');
+- added define('_US_2FAM_PAUSED', 'The site has paused two-factor challenges. Your factor is kept, and remember-me remains unavailable for enrolled accounts.');
+- added define('_US_2FAM_UNAVAILABLE', 'Two-factor setup or management is unavailable. Please contact the site administrator.');
+- added define('_US_2FAM_STARTAGAIN', 'Setup expired or the account changed. Enter your password to start setup again.');
+- added define('_US_2FAM_BADPASSWORD', 'Your current password was not accepted.');
+- added define('_US_2FAM_RESET', 'Reset this user’s two-factor authentication');
+- added define('_US_2FAM_STATUS_NONE', 'Not enrolled');
+- added define('_US_2FAM_STATUS_TOTP', 'Authenticator app enrolled');
+- added define('_US_2FAM_STATUS_EMAIL', 'E-mail codes enrolled');
+- added define('_US_2FAM_STATUS_UNAVAILABLE', 'Status unavailable');
+- added define('_US_2FAM_RESET_HELP', 'This disables the user’s second factor, whichever method they enrolled, and revokes their recovery codes and remember-me cookies. Existing signed-in sessions remain active. Enter your own administrator password to confirm.');
+- added define('_US_2FAM_RESET_DONE', 'The user’s two-factor authentication was reset.');
+- added define('_US_2FAM_BACK', 'Back to account');
+- added define('_US_2FAM_DONE', 'Two-factor authentication is enabled.');
+- added define('_US_2FAM_REPLACED', 'Previous recovery codes have been revoked.');
+- added define('_US_2FAM_NOTICE_SUBJECT', '%s: two-factor authentication changed');
+- added define('_US_2FAM_NOTICE_BODY', 'Two-factor authentication or recovery codes were changed for your account at %s from %s. If this was not you, contact the site administrator.');
+- added define('_US_2FAM_RESET_SUBJECT', '%s: an administrator reset your two-factor authentication');
+- added define('_US_2FAM_RESET_BODY', 'An administrator disabled your second factor and revoked its recovery codes at %s from %s. Existing signed-in sessions remain active. Sign in and set up two-factor authentication again. Contact the site administrator if this was unexpected.');
+
+/upgrade/language/english/twofactor.php (new file)
+- added define('_XOOPS_UPGRADE_TWOFACTOR_SODIUM_OK', 'Sodium is available for two-factor authentication.');
+- added define('_XOOPS_UPGRADE_TWOFACTOR_SODIUM_MISSING', 'Two-factor authentication requires the PHP sodium extension. Enable it for the web server and reload this page. Without it, setup and authenticator-code verification are unavailable; enrolled users need a recovery code or an administrator reset. Upgrading can continue with two-factor authentication off.');
+
+/htdocs/install/language/english/twofactor.php
+- added define('TWOFACTOR_SODIUM', 'Sodium extension: required for two-factor authentication');
+- added define('TWOFACTOR_SODIUM_MSG', 'Enable the PHP sodium extension for the web server and reload this page before enabling two-factor authentication. Without it, setup and authenticator-code verification are unavailable. Installation can continue with two-factor authentication off.');
+
+================================
+2026/09: Version 2.7.4-Beta1
+================================
+/htdocs/modules/system/language/english/menus/menus.php (new file — front-end labels of the default system menu)
+- moved from /htdocs/modules/system/language/english/admin/menus.php, values unchanged:
+  define('MENUS_HOME', 'Home');
+  define('MENUS_ADMIN', 'Administration');
+  define('MENUS_ACCOUNT', 'Account');
+  define('MENUS_ACCOUNT_EDIT', 'Edit Account');
+  define('MENUS_ACCOUNT_LOGIN', 'Login');
+  define('MENUS_ACCOUNT_LOGOUT', 'Logout');
+  define('MENUS_ACCOUNT_REGISTER', 'Sign Up');
+  define('MENUS_ACCOUNT_MESSAGES', 'Messages');
+  define('MENUS_ACCOUNT_NOTIFICATIONS', 'Notifications');
+  define('MENUS_ACCOUNT_TOOLBAR', 'Toolbar');
+  (resolved at render time from titles seeded by include/menu_seed.php; translations go in
+  language/<lang>/menus/menus.php, see menus.dist.php)
+
+/htdocs/modules/system/language/english/admin/users.php
+- added define('_AM_SYSTEM_USERS_NO_SUCH_USER', 'No such user');
+  (used by admin/users/main.php since 2.5 but never defined; PHP 8 raised an
+  undefined-constant error instead of redirecting)
+
+================================
+2026/08: Version 2.7.3-Final
+================================
+/htdocs/language/english/user.php
+- dodano define('_US_SURETOLOGOUT', 'Are you sure you want to log out?');
+  (odjava zdaj zahteva potrditev, kadar zahteva ne vsebuje žetona seje)
+
+================================
+2026/08: Version 2.7.3-RC1
+================================
+/htdocs/class/xoopseditor/sceditor/language/english.php (nova datoteka — urejevalnik SCEditor)
+- dodano define('_XOOPS_EDITOR_SCEDITOR', 'SCEditor (BBCode)');
+- dodano define('_XOOPS_EDITOR_SCEDITOR_STRIKE', 'Strikethrough');
+- dodano define('_XOOPS_EDITOR_SCEDITOR_LEFT', 'Align left');
+- dodano define('_XOOPS_EDITOR_SCEDITOR_CENTER', 'Align center');
+- dodano define('_XOOPS_EDITOR_SCEDITOR_RIGHT', 'Align right');
+- dodano define('_XOOPS_EDITOR_SCEDITOR_SIZE', 'Font Size');
+- dodano define('_XOOPS_EDITOR_SCEDITOR_SIZE_PROMPT', 'Size (%s):');
+- dodano define('_XOOPS_EDITOR_SCEDITOR_EMAIL', 'Email');
+- dodano define('_XOOPS_EDITOR_SCEDITOR_EMAIL_PROMPT', 'Email address:');
+- dodano define('_XOOPS_EDITOR_SCEDITOR_SITEURL', 'Site URL');
+- dodano define('_XOOPS_EDITOR_SCEDITOR_SITEURL_PROMPT', 'Site-relative path:');
+- dodano define('_XOOPS_EDITOR_SCEDITOR_QUOTE', 'Quote');
+- dodano define('_XOOPS_EDITOR_SCEDITOR_CODE', 'Code');
+- dodano define('_XOOPS_EDITOR_SCEDITOR_LIST', 'Bulleted list');
+- dodano define('_XOOPS_EDITOR_SCEDITOR_IMAGE', 'Image');
+- dodano define('_XOOPS_EDITOR_SCEDITOR_IMAGE_PROMPT', 'Image URL:');
+- dodano define('_XOOPS_EDITOR_SCEDITOR_YOUTUBE', 'YouTube');
+- dodano define('_XOOPS_EDITOR_SCEDITOR_YOUTUBE_PROMPT', 'YouTube URL or video ID:');
+- dodano define('_XOOPS_EDITOR_SCEDITOR_WIDTH_PROMPT', 'Width:');
+- dodano define('_XOOPS_EDITOR_SCEDITOR_HEIGHT_PROMPT', 'Height:');
+- dodano define('_XOOPS_EDITOR_SCEDITOR_WIKI', 'Wiki link');
+- dodano define('_XOOPS_EDITOR_SCEDITOR_WIKI_PROMPT', 'Wiki page:');
+
+================================
+2026/07: Version 2.7.1-Final
+================================
+/htdocs/themes/xbootstrap5/language/english/main.php
+- dodano define('THEME_COMMENT_OPTIONS', 'Comment View Options');
+  (že prisotno v themes/xswatch5; dodano tukaj zaradi doslednosti)
+
+Konstante zasebnih sporočil so bile preimenovane v standardne predpone
+_MD_ / _AM_ / _MI_. Angleške vrednosti se niso spremenile, zato morajo prevajalci
+le preimenovati konstante v svojih datotekah - ponovni prevod ni potreben.
+
+/htdocs/language/english/pmsg.php
+- preimenovano _PM_* -> _MD_PM_* (35 konstant, npr. _PM_DELETED -> _MD_PM_DELETED)
+
+/htdocs/modules/pm/language/english/main.php
+- preimenovano _PM_* -> _MD_PM_* (69 konstant, npr. _PM_DELETED -> _MD_PM_DELETED)
+
+/htdocs/modules/pm/language/english/admin.php
+- preimenovano _PM_AM_* -> _AM_PM_* (8 konstant, npr. _PM_AM_PRUNE -> _AM_PM_PRUNE)
+
+/htdocs/modules/pm/language/english/modinfo.php
+- preimenovano _PM_MI_* -> _MI_PM_* (18 konstant, npr. _PM_MI_NAME -> _MI_PM_NAME)
+
+================================
+2026/05/17: Version 2.7.1-Betas/RC1
+================================
+/htdocs/modules/system/language/english/admin/blocksadmin.php
+- dodano define('_AM_SYSTEM_BLOCKS_INVALID_CLONE', 'Invalid block parameters.');
+
+================================
+2025/03/30: Različica 2.7.0-Betas (prej izdana kot 2.5.12-Betas)
+================================
+/htdocs/install/language/english/install.php
+- dodano define('MISSING_REQUIRED_EXTENSIONS', 'Required PHP extensions are missing');
+- dodano define('MISSING_REQUIRED_EXTENSIONS_MSG', 'XOOPS cannot be installed because the following mandatory PHP extension(s) are not available: %s. Enable them in your PHP configuration (php.ini) and restart your web server, then reload this page.');
+
+/htdocs/modules/system/language/english/admin/modulesadmin.php
+- dodano define('_AM_SYSTEM_MODULES_CONFIG_DATA_INVALID', ' ERROR: Skipped malformed config entry %s. ');
+
+/htdocs/modules/system/language/english/admin.php
+- dodana define('_AM_SYSTEM_MENUS', 'Meniji');
+- dodana define('_AM_SYSTEM_MENUS_DESC', 'Upravljanje navigacijskih menijev po spletnem mestu');
+
+/htdocs/modules/system/language/english/modinfo.php
+- dodana define('_MI_SYSTEM_MENUS_ACTIVE', 'Omogoči sistem menijev');
+- dodano define('_MI_SYSTEM_MENUS_ACTIVE_DESC', 'Omogoči vgrajen sistem upravljanja menijev za navigacijo po spletnem mestu');
+
+/htdocs/modules/system/language/english/admin/menus.php (NOVA DATOTEKA)
+Obe polji
+- dodan define('_AM_SYSTEM_MENUS_NAV_MAIN', 'Upravitelj menijev');
+- dodana define('_AM_SYSTEM_MENUS_NAV_BACK', 'Nazaj na seznam menijev');
+- ​​dodana define('_AM_SYSTEM_MENUS_NAV_CATEGORY', 'Pogled kategorije');
+- dodano define('_AM_SYSTEM_MENUS_NAV_TIPS', '<strong>Namigi:</strong><ul>...');
+- dodana define('_AM_SYSTEM_MENUS_ACTIVE', 'Aktivno');
+- dodana define('_AM_SYSTEM_MENUS_ACTIVE_YES', 'Omogočeno');
+- dodana define('_AM_SYSTEM_MENUS_ACTIVE_NO', 'Onemogočeno');
+- dodano define('_AM_SYSTEM_MENUS_SAVED', 'Uspešno shranjeno');
+- dodano define('_AM_SYSTEM_MENUS_DELETED', 'Uspešno izbrisano');
+- dodano define('_AM_SYSTEM_MENUS_ORDER_SAVED', 'Naročilo shranjeno');
+- dodana define('_AM_SYSTEM_MENUS_LISTCAT', 'Seznam kategorij');
+- dodano define('_AM_SYSTEM_MENUS_LISTITEM', 'Elementi seznama');
+- ​​dodana define('_AM_SYSTEM_MENUS_ADDCAT', 'Dodaj kategorijo');
+- dodano define('_AM_SYSTEM_MENUS_EDITCAT', 'Urejanje kategorije');
+- dodana define('_AM_SYSTEM_MENUS_DELCAT', 'Izbriši kategorijo');
+- dodana define('_AM_SYSTEM_MENUS_CATTITLE', 'Naslov kategorije');
+- dodano define('_AM_SYSTEM_MENUS_CATTITLE_DESC', 'Tu je mogoče uporabiti ime jezikovne konstante (npr. MENUS_HOME), tako da je oznaka prevedljiva.');
+Iskalniki
+- dodana define('_AM_SYSTEM_MENUS_CATPREFIX', 'Predpona (HTML)');
+- dodano define('_AM_SYSTEM_MENUS_CATPREFIX_DESC', 'Izbirna oznaka, prikazana pred naslovom kategorije, kot je ikona Font Awesome.');
+- dodana define('_AM_SYSTEM_MENUS_CATSUFFIX', 'Pripona (HTML)');
+- dodano define('_AM_SYSTEM_MENUS_CATSUFFIX_DESC', 'Izbirna oznaka, prikazana za naslovom kategorije.');
+- dodano define('_AM_SYSTEM_MENUS_CATURL', 'URL');
+- dodano define('_AM_SYSTEM_MENUS_CATURL_DESC', 'Povezava za samo kategorijo, kot je "index.php" ali absolutni URL.');
+- dodano define('_AM_SYSTEM_MENUS_CATTARGET', 'Ciljna povezava');
+- dodana define('_AM_SYSTEM_MENUS_CATPOSITION', 'Položaj');
+- dodano define('_AM_SYSTEM_MENUS_DELCAT_CONFIRM', 'Ali ste prepričani, da želite izbrisati kategorijo "%s" in vse njene elemente?');
+- dodano define('_AM_SYSTEM_MENUS_ADDITEM', 'Dodaj element');
+- dodana define('_AM_SYSTEM_MENUS_EDITITEM', 'Uredi element');
+- dodana define('_AM_SYSTEM_MENUS_DELITEM', 'Izbriši element');
+- ​​dodana define('_AM_SYSTEM_MENUS_ITEMTITLE', 'Naslov predmeta');
+- dodano define('_AM_SYSTEM_MENUS_ITEMTITLE_DESC', 'Tu je mogoče uporabiti ime jezikovne konstante, tako da je oznaka prevedljiva.');
+- dodana define('_AM_SYSTEM_MENUS_ITEMPREFIX', 'Predpona (HTML)');
+- ​​dodano define('_AM_SYSTEM_MENUS_ITEMPREFIX_DESC', 'Izbirna oznaka, prikazana pred naslovom predmeta, kot je ikona Font Awesome.');
+- dodana define('_AM_SYSTEM_MENUS_ITEMSUFFIX', 'Pripona (HTML)');
+- dodano define('_AM_SYSTEM_MENUS_ITEMSUFFIX_DESC', 'Izbirna oznaka, prikazana za naslovom predmeta. Podpira ogrado <{xoInboxCount}>.');
+- dodano define('_AM_SYSTEM_MENUS_ITEMURL', 'URL');
+- dodano define('_AM_SYSTEM_MENUS_ITEMTARGET', 'Cilj povezave');
+- dodano define('_AM_SYSTEM_MENUS_ITEMPOSITION', 'Položaj');
+- dodan define('_AM_SYSTEM_MENUS_ITEMPARENT', 'Nadrejeni element');
+- dodano define('_AM_SYSTEM_MENUS_ITEMCATEGORY', 'Kategorija');
+- ​​dodano define('_AM_SYSTEM_MENUS_DELITEM_CONFIRM', 'Ali ste prepričani, da želite izbrisati postavko "%s" in njene podpostavke?');
+- dodano define('_AM_SYSTEM_MENUS_TARGET_SELF', 'Isto okno');
+- dodana define('_AM_SYSTEM_MENUS_TARGET_BLANK', 'Novo okno');
+- dodano define('_AM_SYSTEM_MENUS_PERMISSION_VIEW_CATEGORY', 'Skupine, ki lahko vidijo to kategorijo');
+- dodano define('_AM_SYSTEM_MENUS_PERMISSION_VIEW_CATEGORY_DESC', 'Uporabniki morajo imeti dostop do kategorije, preden kateri koli njen element postane viden.');
+- dodano define('_AM_SYSTEM_MENUS_PERMISSION_VIEW_ITEM', 'Skupine, ki lahko vidijo ta element');
+- dodano define('_AM_SYSTEM_MENUS_PERMISSION_VIEW_ITEM_DESC', 'Dovoljenja elementov se preverijo po dovoljenju nadrejene kategorije.');
+- dodana define('_AM_SYSTEM_MENUS_ERROR_CATNOTFOUND', 'Kategorije ni bilo mogoče najti');
+- dodano define('_AM_SYSTEM_MENUS_ERROR_CATPROTECTED', 'Zaščitene kategorije ni mogoče izbrisati');
+- dodano define('_AM_SYSTEM_MENUS_ERROR_CATINACTIVE', 'Ni mogoče aktivirati: kategorija je neaktivna');
+- dodano define('_AM_SYSTEM_MENUS_ERROR_ITEMNOTFOUND', 'Elementa ni bilo mogoče najti');
+- dodano define('_AM_SYSTEM_MENUS_ERROR_ITEMPROTECTED', 'Zaščitenega elementa ni mogoče izbrisati');
+- dodano define('_AM_SYSTEM_MENUS_ERROR_ITEMPARENT', 'Izbran je neveljaven nadrejeni element');
+- dodano define('_AM_SYSTEM_MENUS_ERROR_ITEMCYCLE', 'Nadrejenega ni mogoče nastaviti: ustvaril bi krožno referenco');
+- dodano define('_AM_SYSTEM_MENUS_ERROR_ITEMDEPTH', 'Največja globina gnezdenja (3 ravni) je presežena');
+- dodano define('_AM_SYSTEM_MENUS_ERROR_PARENTINACTIVE', 'Ni mogoče aktivirati: nadrejeni element je neaktiven');
+- dodano define('_AM_SYSTEM_MENUS_ERROR_NOITEMS', 'V tej kategoriji ni elementov podmenija.');
+- dodano define('_AM_SYSTEM_MENUS_ERROR_ITEMEDIT', 'Omogoči ta element pred urejanjem');
+- dodano define('_AM_SYSTEM_MENUS_ERROR_ITEMDISABLE', 'Omogoči ta element pred brisanjem');
+- dodano define('MENUS_HOME', 'Domov');
+- dodano define('MENUS_ADMIN', 'Administracija');
+- dodano define('MENUS_ACCOUNT', 'Račun');
+- dodano define('MENUS_ACCOUNT_EDIT', 'Uredi račun');
+- dodano define('MENUS_ACCOUNT_LOGIN', 'Prijava');
+- dodano define('MENUS_ACCOUNT_LOGOUT', 'Odjava');
+- dodano define('MENUS_ACCOUNT_REGISTER', 'Prijava');
+- dodana define('MENUS_ACCOUNT_MESSAGES', 'Sporočila');
+- dodano define('MENUS_ACCOUNT_NOTIFICATIONS', 'Obvestila');
+- dodano define('MENUS_ACCOUNT_TOOLBAR', 'Orodna vrstica');
+
+/htdocs/modules/system/constants.php
+- dodano define('XOOPS_SYSTEM_MENUS', 19);
+
+/htdocs/modules/system/language/english/blocks.php
+-added define('_MB_SYSTEM_WAITING_CONTENT_DEPRECATED', "Blok 'Čakajoče vsebine' je zastarel od XOOPS 2.5.11, prosimo, uporabite Čakajoči modul");
+
+/htdocs/install/language/english/welcome.php
+- posodobljeni različici PHP & MySQL
+
+/htdocs/modules/pm/language/english/main.php
+- posodobljeno define('_MD_PM_EMAIL_DESC', 'Dragi %s, to sporočilo je bilo preneseno iz vašega računa na ' . $GLOBALS['xoopsConfig']['sitename']);
+Povezava
+- posodobljeno define('_MD_PM_EMAIL_DESC', 'Dragi %s, to sporočilo je bilo preneseno iz vašega računa na ' . $GLOBALS['xoopsConfig']['sitename']);
+
+/htdocs/language/english/user.php
+- posodobljeno define('_US_SORRYNOTFOUND', 'Žal ni bilo najdenih ustreznih podatkov o uporabniku.');
+- posodobljena define('_US_SORRYNOTFOUND', 'Če se račun ujema z navedenimi informacijami, bomo obdelali vašo zahtevo. Če v kratkem ne prejmete e-pošte, preverite mapo z vsiljeno pošto ali se obrnite na skrbnika spletnega mesta.');
+
+- posodobljeno define('_US_PWDMAILED', 'Geslo za %s poslano.');
+- posodobljeno define('_US_PWDMAILED', 'Če obstaja račun za to e-pošto, boste prejeli navodila za ponastavitev gesla. Po potrebi preverite mapo z neželeno pošto ali se obrnite na skrbnika mesta.');
+
+- posodobljeno define('_US_CONFMAIL', 'Potrditveno e-poštno sporočilo za %s poslano.');
+- posodobljeno define('_US_CONFMAIL', 'Če obstaja račun za to e-pošto, boste prejeli navodila za ponastavitev gesla. Po potrebi preverite mapo z vsiljeno pošto ali se obrnite na skrbnika spletnega mesta.');
+
+/htdocs/class/xoopseditor/tinymce5/language/english.php
+- preimenoval _XOOPS_EDITOR_TINYMCE_LANGUAGE5 v _XOOPS_EDITOR_TINYMCE5_LANGUAGE
+
+/htdocs/modules/system/themes/transition/language/english/admin.php
+- preimenoval _OXYGEN_Server_API v _OXYGEN_SERVER_API
+
+/htdocs/modules/system/language/english/admin/preferences.php.
+- dodano define('_MD_AM_SENDMAIL_NOT_FOUND', 'Binarne datoteke Sendmail ni bilo mogoče najti. Preverite konfiguracijo strežnika.');
+- dodano define('_MD_AM_SENDMAIL_HELP_MISSING_BIN', 'Zaznana ni bila veljavna dvojiška datoteka, združljiva s sendmailom. Namestite MTA (npr. Postfix, msmtp) ali preklopite na SMTP v nastavitvah.');
+
+/htdocs/modules/system/language/english/admin/users.php
+- dodana define('_AM_SYSTEM_USERS_UNKNOWN_GROUP', 'Neznana skupina');
+
+/htdocs/modules/system/language/english/comment.php
+- dodano define('_CM_ADDCOMMENT', 'Dodaj komentar');
+
+
+/htdocs/install/language/english/install.php
+- dodano define('_SPLETNO_IME', 'XOOPS mesto');
+- dodano define('_WEBSITE_SLOGAN', 'Samo uporabite!');
+- dodan define('_WEBSITE_META_KEYWORDS', 'xoops, ogrodje spletne aplikacije, cms, sistem za upravljanje vsebin');
+- dodano define('_WEBSITE_FOOTER', "Poganja XOOPS © 2001-{X_YEAR} <a href='https://xoops.org' rel='external' title='Projekt XOOPS'>Projekt XOOPS</a>");
+- dodano define('_WEBSITE_COPYRIGHT', 'Avtorske pravice © 2001-{X_YEAR}');
+- dodano define('_WEBSITE_DESCRIPTION', 'XOOPS je dinamičen objektno usmerjen odprtokodni portalski skript, napisan v PHP.');
+- dodano define('_WEBSITE_CENSOR_REPLACE', 'UPS');
+
+
+================================
+2023/10/01: Različica 2.5.11-končna
+================================
+/language/english/uploader.php
+-added define('_ER_UP_MODE_NOT_CHANGED', 'Datoteka je bila naložena, vendar ni bilo mogoče spremeniti načina');
+
+================================
+2023/10/01: Različica 2.5.11-RC3
+================================
+
+SPREMENJENE DATOTEKE:
+upgrade/language/english/upgrade.php
+upgrade/language/english/smarty3.php
+
+htdocs/class/xoopseditor/tinymce/language/english.php
+- dodana define('_FAILGETIMG', 'Neuspešno pridobivanje slike %s');
+
+/htdocs/modules/system/language/english/modinfo.php
+- dodana define('_MI_DEFAULT_NOTIFICATION_METHOD_DISABLE', 'Začasno onemogoči');
+- dodano define('_MI_DEFAULT_NOTIFICATION_METHOD_EMAIL', 'E-pošta');
+- ​​dodano define('_MI_DEFAULT_NOTIFICATION_METHOD_PM', 'Zasebno sporočilo');
+
+/htdocs/modules/system/language/english/admin/preferences.php
+- dodano define('_MD_AM_DEFAULT_NOTIFICATION_METHOD', 'Privzeti način obveščanja');
+- dodano define('_MD_AM_DEFAULT_NOTIFICATION_METHOD_DESC', 'Za nove uporabnike, ko se naročijo na obvestila iz npr. foruma.');
+- dodano define('_MD_AM_MODULEPREF',
+
+
+================================
+2023/03/19: Različica 2.5.11-RC1
+================================
+
+SPREMENJENE DATOTEKE:
+htdocs/language/english/global.php
+- dodano define('_DB_QUERY_ERROR', 'Poizvedba ni uspela! SQL: %s - Napaka: ');
+- dodano define('_PRINT', 'Natisni');
+- dodano define('_PDF', 'PDF');
+- dodano define('_OFF', 'Off');
+
+================================
+2021/09/02: Različica 2.5.11-beta
+================================
+
+SPREMENJENE DATOTEKE:
+htdocs/language/english/admin.php
+- dodano define('_AD_WARNING_NO_XML', 'Za to funkcijo je potrebna razširitev PHP XML.');
+
+htdocs/xoops_lib/modules/protector/language/english/admin.php
+- dodano define('_AM_ADMINSTATS_LAST_MONTH', 'Prejšnji mesec');
+- dodan define('_AM_ADMINSTATS_LAST_WEEK', 'Prejšnji teden');
+- dodano define('_AM_ADMINSTATS_LAST_DAY', 'Zadnji dan');
+- ​​dodana define('_AM_ADMINSTATS_LAST_HOUR', 'Zadnja ura');
+
+htdocs/language/english/global.php
+- dodano define('_PRINT', 'Natisni');
+- dodano define('_PDF', 'PDF');
+- dodano define('_OFF', 'Off');
+- spremenjeno define('_ON', 'Vklopljeno'); //od 'on'
+
+htdocs/language/english/global.php
+- spremenjeno define('_SIZE', 'Velikost'); // velikost pisave
+- spremenjeno define('_FONT', 'Pisava'); // družina pisav
+- spremenjeno define('_COLOR', 'Barva'); // barva pisave
+
+htdocs/install/language/english/install.php
+- dodano define('ERR_COPY_CONFIG_FILE', 'Ni bilo mogoče kopirati konfiguracijske datoteke %s');
+
+htdocs/install/language/english/welcome.php
+- spremenjene priporočene različice PHP & MySQL, povezave spremenjene na "https:"
+
+htdocs/modules/system/language/english/admin/preferences.php
+- spremenila define('_MD_AM_SMTPHOSTDESC', 'Eno ime gostitelja ali več imen gostiteljev, ločenih s podpičjem.<br>Določite lahko tudi različna vrata za vsakega gostitelja z uporabo te oblike: [ime gostitelja:vrata] (npr. "smtp1.example.com:25;smtp2.example.com").<br>Določite lahko tudi šifriranje vnesite, na primer: (npr. "tls://smtp1.example.com:587;ssl://smtp2.example.com:465").<br>Hosti bodo preizkušeni po vrstnem redu.');
+
+htdocs/modules/system/language/english/help/blocksadmin.html
+
+htdocs/modules/system/language/english/admin/modulesadmin.php
+- spremenjeno define('_AM_SYSTEM_MODULES_ADMIN', 'Administracija modula XOOPS');
+
+NOVE DATOTEKE:
+htdocs/themes/xswatch4/language/english/main.php
+Začeto kot kopija xswatch/language/english/main.php nato:
+- dodano define('THEME_TOOLBAR_DEBUGMODE', 'Način odpravljanja napak');
+- dodano define('THEME_TOOLBAR_THIS_MODULE', 'Ta modul');
+- dodano define('THEME_PERMISSIONS_LEGEND', 'Dovoljenja in legenda');
+- dodano define('THEME_INBOX_ALERT', 'PM Alert');
+- dodano define('THEME_INBOX_LINK', 'Kliknite tukaj za ogled mape Prejeto!');
+- dodana define('THEME_EVENT_DOWNLOADS', 'Prenosi dogodkov');
+- dodano define('THEME_FILE_NAME', 'Datoteka');
+- dodano define('THEME_FILE_SIZE', 'Velikost');
+- dodano define('THEME_CONTROL_NEXT', 'Naprej');
+- dodano define('THEME_CONTROL_PREVIOUS', 'Prejšnja');
+
+htdocs/language/english/user.php
+- dodano define('_US_DESCRIPTIONMIN', 'Najmanjša zahtevana dolžina: %s');
+- dodano define('_US_DESCRIPTIONMAX', 'Največja dolžina: %s');
+
+htdocs/modules/system/language/english/admin/mailusers.php
+- dodan define('_AM_SYSTEM_MAILUSERS_MAILTAGS5', '{X_NAME} bo natisnil ime ali razimenoval, če je prazno');
+
+htdocs/modules/system/language/english/admin/images.php
+- dodano define("_AM_SYSTEM_IMAGES_SCATDELNG","Te kategorije ni mogoče izbrisati");
+
+htdocs/modules/system/language/english/admin/modulesadmin.php
+- ​​dodano define('_AM_SYSTEM_MODULES_INSTALL_THISMODULE', 'Ta modul skrbnik');
+
+IBRISANE DATOTEKE:
+htdocs/modules/system/language/english/admin/users.php
+- izbrisano define('_AM_SYSTEM_USERS_MODIFYUSER', 'Spremeni uporabnika');
+- deleted define('_AM_SYSTEM_USERS_DELUSER', 'Izbriši uporabnika');
+- izbrisano define('_AM_SYSTEM_USERS_GO', 'Pojdi!');
+
+================================
+2019/04/29: Različica 2.5.10 končna
+================================
+DODANO/IZBRISANO DEFINIRA:
+htdocs/xoops_lib/modules/protector/language/english/admin.php
+- dodano define('_AM_LABEL_BAN_BY_IP', 'Prepoved IP-jev na preverjenih zapisih:');
+- dodano define('_AM_BUTTON_BAN_BY_IP', 'IP Ban!');
+- dodano define('_AM_JS_BANCONFIRM', 'IP prepovedi so OK?');
+- dodana define('_AM_MSG_BANNEDIP', 'IP-ji so prepovedani');
+- dodan define('_AM_ADMINSTATS_TITLE', 'Povzetek dnevnika zaščite');
+
+htdocs/xoops_lib/modules/protector/language/english/modinfo.php
+- dodana definicija ($constpref . '_ADMINSTATS', 'Pregled');
+- ​​dodana definicija ($constpref . '_BANIP_TIME0DSC', 'Čas začasne zaustavitve v sekundah za samodejno prepoved IP');
+
+htdocs/language/english/uploader.php
+- dodano define('_ER_UP_INDEXNOTSET', 'Poskusi pridobiti več datotek, indeks mora biti nastavljen.');
+
+htdocs/language/english/admin.php
+- dodano define('_AD_WARNING_OLD_PHP', 'OPOZORILO: Razmislite o nadgradnji na novejšo različico PHP. Različica %s ali novejša je priporočena in bo potrebna v prihodnjih različicah XOOPS.');
+
+SPREMENJENO DEFINIRA
+htdocs/xoops_lib/modules/protector/language/english/admin.php
+- define('_AM_TXT_HOWTOCHANGEDB',"Če želite spremeniti predpono,<br> ročno uredite %s/data/secure.php.<br><br>define('XOOPS_DB_PREFIX', '<b>%s</b>');");
+
+htdocs/install/english/welcome.php
+- spremenjena priporočena različica PHP, dodan razdelek Posebne opombe za SELinux
+
+/home/richard/sites/x258i/htdocs/Frameworks/moduleclasses/moduleadmin/language/english/main.php
+- v definiciji '_AM_MODULEADMIN_ADMIN_FOOTER' so spremenjene povezave XOOPS v 'https://xoops.org'
+
+NOVE DATOTEKE:
+ni na voljo
+
+===============================
+2017/08/01: Različica 2.5.9 končna
+===============================
+DODANO/IZBRISANO DEFINIRA
+
+htdocs/Frameworks/moduleclasses/moduleadmin/language/english/main.php
+- dodano define('_AM_MODULEADMIN_ABOUT_AMOUNT', 'Znesek');
+- dodano define('_AM_MODULEADMIN_ABOUT_AMOUNT_TTL', 'Prosimo, vnesite znesek v USD, npr. 25,00 $');
+- dodano define('_AM_MODULEADMIN_ABOUT_AMOUNT_CURRENCY', 'USD');
+- dodano define('_AM_MODULEADMIN_ABOUT_AMOUNT_SUGGESTED', '25.00');
+- dodano define('_AM_MODULEADMIN_ABOUT_AMOUNT_PATTERN', '\\$?[0-9]+(,[0-9]{3})*(\\.[0-9]{0,2})?$');
+- dodano define('_AM_MODULEADMIN_ABOUT_DONATE_IMG_ALT', 'Donirajte s PayPal ali večjo kreditno kartico na spletu!');
+
+htdocs/install/language/english/install.php
+*OPOMBA* Namestitveni program je bil bistveno spremenjen, zato je treba to datoteko pozorno pregledati
+- dodano define("CURL_HTTP", "Knjižnica URL-jev odjemalcev (cURL)");
+- dodano define('XOOPS_COOKIE_DOMAIN_LABEL', 'Domena piškotka za spletno stran');
+- dodano define('XOOPS_COOKIE_DOMAIN_HELP', 'Domena za nastavitev piškotkov. Lahko je prazna, celoten gostitelj iz URL-ja (www.example.com) ali registrirana domena brez poddomen (example.com) za skupno rabo med poddomenami (www.example.com in blog.example.com.)');
+- dodano define('INTL_SUPPORT', 'Funkcije internacionalizacije');
+- dodano define('XOOPS_SOURCE_CODE', "XOOPS na GitHubu");
+- dodano define('XOOPS_INSTALLING', 'Namestitev');
+- dodano define('XOOPS_ERROR_ENCOUNTERED', 'Napaka');
+- dodana define('XOOPS_ERROR_SEE_BELOW', 'Glejte spodaj za sporočila.');
+- dodano define('MODULES_AVAILABLE', 'Razpoložljivi moduli');
+- dodano define('INSTALL_THIS_MODULE', 'Dodaj %s');
+
+htdocs/install/language/english/finish.php
+- sprememba za napotitev novih uporabnikov na xoops.org za informacije o modulih in temah
+
+htdocs/language/english/global.php
+- dodano define('_UPLOAD', 'Naloži');
+- dodano define('_SELECTFILES', 'Izberi datoteke');
+- dodana define('_DROPFILESHERE', 'Spusti datoteke sem');
+- dodano define('_RETRY', 'Poskusi znova');
+- dodano define('_OK', 'V redu');
+- dodano define('_FORMATPROGRESS', '{percent}% od {total_size}');
+- ​​dodana define('_FAILUPLOAD', 'Nalaganje ni uspelo!');
+- dodano define('_WAITINGFORRESPONSE', 'Obdelava...');
+- dodano define('_PAUSED', 'Zaustavljeno');
+- dodano define('_PROCESSINGDROPPEDFILES', 'Obdelava izpuščenih datotek...');
+- dodano define('_TYPEERROR', '{file} ima neveljavno končnico. Veljavne končnice: {extensions}!');
+- dodano define('_SIZEERROR', '{file} je prevelika, največja velikost datoteke je {sizeLimit}!');
+- dodano define('_MINSIZEERROR', '{file} je premajhna, najmanjša velikost datoteke je {minSizeLimit}!');
+- dodano define('_EMPTYERROR', '{datoteka} je prazna, ponovno izberite datoteke brez nje!');
+- dodano define('_NOFILESERROR', 'Ni datotek za nalaganje!');
+- dodano define('_TOOMANYITEMSERROR', 'Naloženih bi bilo preveč elementov ({netItems}). Omejitev elementov je {itemLimit}!');
+- dodano define('_MAXHEIGHTIMAGEERROR', 'Slika je previsoka!');
+- dodano define('_MAXWIDTHIMAGEERROR', 'Slika je preširoka!');
+- dodano define('_MINHEIGHTIMAGEERROR', 'Slika ni dovolj visoka!');
+- dodano define('_MINWIDTHIMAGEERROR', 'Slika ni dovolj široka!');
+- dodano define('_RETRYFAILTOOMANYITEMS', 'Ponovni poskus ni uspel - dosegli ste omejitev datotek!');
+- ​​dodano define('_ONLEAVE', 'Datoteke se nalagajo, če zapustite zdaj, bo nalaganje preklicano!');
+- dodano define('_UNSUPPORTEDBROWSERIOS8SAFARI', 'Nepopravljiva napaka - ta brskalnik ne dovoljuje kakršnega koli nalaganja datotek zaradi resnih napak v iOS8 Safari. Prosimo, uporabljajte iOS8 Chrome, dokler Apple ne odpravi teh težav!');
+
+htdocs/language/english/uploader.php
+- dodano define('_ER_UP_INISIZE', 'Naložena datoteka presega direktivo upload_max_filesize v php.ini');
+- dodano define('_ER_UP_FORMSIZE', 'Naložena datoteka presega direktivo MAX_FILE_SIZE, ki je bila podana v obrazcu HTML');
+- dodano define('_ER_UP_PARTIAL', 'Naložena datoteka je bila le delno naložena');
+- dodana define('_ER_UP_NOFILE', 'Nobena datoteka ni bila naložena');
+- dodano define('_ER_UP_NOTMPDIR', 'Manjka začasna mapa');
+- dodano define('_ER_UP_CANTWRITE', 'Datoteke ni bilo mogoče zapisati na disk');
+- dodano define('_ER_UP_EXTENSION', 'Nalaganje datoteke je ustavilo razširitev. Ogled phpinfo()');
+- dodana define('_ER_UP_UNKNOWN', 'Neznana napaka pri nalaganju');
+
+htdocs/language/english/user.php
+- ​​izbrisano define('_US_USECOOKIE', 'Shrani moje uporabniško ime v piškotku za 1 leto');
+
+htdocs/modules/profile/language/english/admin.php
+- dodano define('_PROFILE_AM_CANNOTDEACTIVATEWEBMASTERS', 'Ne morete deaktivirati računa spletnega skrbnika');
+
+htdocs/modules/system/language/english/admin/comments.php
+- dodano define('_MP_DELETECOUNT', 'Število članov v skupini je preveliko ( > 4.000) ');
+
+htdocs/modules/system/language/english/admin/userrank.php
+- dodana define('_AM_SYSTEM_USERRANK_ERROR', 'Napake');
+
+upgrade/language/english/upgrade.php
+- dodano define('_LANGUAGE', 'Jezik');
+- dodano define('_SUPPORT', 'Podpora');
+- dodano define('_XOOPS_SOURCE_CODE', 'XOOPS na GitHubu');
+- dodana define('_PATCH_COUNT', 'Sklopi popravkov');
+- dodano define('_USERNAME_PLACEHOLDER', 'Vaše uporabniško ime');
+- dodano define('_PASSWORD_PLACEHOLDER', 'Vaše geslo');
+- dodano define('_CONTINUE', 'Nadaljuj');
+- dodano define('XOOPS_ERROR_ENCOUNTERED', 'Napaka');
+- dodana define('XOOPS_ERROR_SEE_BELOW', 'Glejte spodaj za sporočila.');
+
+htdocs/themes/xbootstrap/language/english/main.php
+- dodano define("THEME_USER_WELCOME", "Dobrodošli");
+
+NOVE DATOTEKE:
+- htdocs/modules/system/themes/transition/language/english/admin.php
+- htdocs/modules/system/themes/transition/language/english/localsupport.php
+
+- nadgradnja/jezik/angleščina/
+*OPOMBA* Koda nadgradnje je bila bistveno spremenjena, zato je treba te datoteke natančno pregledati
+- premaknjene vse jezikovne datoteke na popravek iz imenikov popravkov v nadgradnjo/jezik/*
+  tj. upgrade/upd-2.0.18-to-2.3.0/language/english.php je postal
+  upgrade/language/english/upd-2.0.18-to-2.3.0.php
+
+- upgrade/language/english/support.php (enako kot htdocs/install/language/english/support.php)
+- upgrade/language/english/welcome.php
+
+===============================
+2016/05/27: Različica 2.5.8
+===============================
+DODANO/IZBRISANO DEFINIRA
+
+/install/language/english/install.php
+/modules/system/language/english/admin/modulesadmin.php
+- dodano define('_AM_SYSTEM_MODULES_INSTALL_MORE',"Namesti več modulov");
+
+/modules/system/language/english/admin/users.php
+define('_AM_SYSTEM_USERS_ACTIVATE', 'Aktiviraj uporabnika');
+
+/modules/system/language/english/blocks.php
+define('_MB_SYSTEM_BLOCK_HEIGHT',"Višina bloka (črte)");
+
+install/language/english/install.php
+define('CHMOD_CHGRP_REPEAT', 'Poskusi znova');
+define('CHMOD_CHGRP_IGNORE', 'Vseeno uporabi');
+define('CHMOD_CHGRP_ERROR', 'Namestitveni program morda ne bo mogel zapisati konfiguracijske datoteke %1$s.<p>PHP piše datoteke pod uporabnikom %2$s in skupino %3$s.<p>Strašno
+
+SPREMENJENO DEFINIRA
+xoops_lib/modules/protector/language/english/modinfo.php
+define($constpref. '_HIJACK_TOPBITDSC', ...
+
+/modules/system/themes/default/language/english/admin.php
+define('_OXYGEN_CODESVN', 'Repozitorij kod');
+
+install/language/english/install.php
+define('SAVED_MAINFILE', 'Nastavitve shranjene');
+define('ERR_NEED_WRITE_ACCESS', 'Strežnik mora imeti dostop za pisanje do naslednjih datotek in map<br />(tj. <em>chmod 775 directory_name</em> na strežniku UNIX/LINUX)<br />Če niso na voljo ali niso pravilno ustvarjeni, jih ustvarite ročno in nastavite ustrezna dovoljenja.');
+define('ERR_COPY_MAINFILE', 'Ni bilo mogoče kopirati distribucijske datoteke v %s');
+define('ERR_WRITE_MAINFILE', 'Ni bilo mogoče pisati v %s. Preverite dovoljenje za datoteko in poskusite znova.');
+define('ERR_READ_MAINFILE', 'Ni bilo mogoče odpreti %s za branje');
+
+/modules/system/themes/zetadigme/language/english/admin.php
+define('_MD_CODESVN', 'Repozitorij kod');
+
+NOVE DATOTEKE:
+/language/english/stopwords.php
+/language/english/xmf.php
+
+POSODOBLJEN primer razreda XoopsMailerLocal:
+htdocs/language/english/xoopsmailerlocal.php
+
+===============================
+2014/06/14: Različica 2.5.7 končna
+===============================
+DODANO/IZBRISANO DEFINIRA
+
+/install/language/english/install.php
+- dodano define('WRITTEN_LICENSE',"Pisan licenčni ključ XOOPS %s: <strong>%s</strong>");
+
+===============================
+2014/03/18: Različica 2.5.7 RC1
+===============================
+DODANO/IZBRISANO DEFINIRA
+
+/modules/system/language/english/admin.php
+- dodano define('_AM_SYSTEM_USAGE',"Uporaba");
+- dodano define('_AM_SYSTEM_ACTIVE',"Aktivno");
+
+
+===============================
+2012/04/15: Različica 2.5.5
+===============================
+DODANO/IZBRISANO DEFINIRA
+
+/Frameworks/moduleclasses/moduleadmin/language/english/main.php
+- dodan define("_AM_MODULEADMIN_HOME", "Domača stran");
+- dodano define("_AM_MODULEADMIN_DASHBOARD", "Nadzorna plošča");
+- dodan define("_AM_MODULEADMIN_ABOUT", "O");
+- dodano define("_AM_MODULEADMIN_PERMISSIONS", "Dovoljenja");
+- dodano define("_AM_MODULEADMIN_ABOUT_RELEASEDATE","Izdano: ");
+- dodano define("_AM_MODULEADMIN_ABOUT_AUTHOR","Avtor: ");
+- dodano define("_AM_MODULEADMIN_ABOUT_CREDITS","Krediti: ");
+- dodano define("_AM_MODULEADMIN_ABOUT_LICENSE","Licenca: ");
+- dodano define("_AM_MODULEADMIN_ABOUT_AUTHOR_NAME","Ime avtorja: ");
+- dodano define("_AM_MODULEADMIN_ABOUT_AUTHOR_INFO","Podatki o avtorju");
+- dodano define("_AM_MODULEADMIN_ADMIN_FOOTER", "<div class='center smallsmall italic pad5'>Ta modul vzdržuje <a class='tooltip' rel='external' href='http://xoops.org/' title='Visit XOOPS Community'>XOOPS Community</a></div>");
+
+/language/english/calendar.php
+- dodan define("_CAL_FORMAT","Y-m-d");
+
+/xoops_lib/modules/protector/language/english/modinfo.php
+
+- dodana definicija ($constpref."_ADMINHOME","Domača stran");
+- dodana definicija ($constpref."_ADMINABOUT","O programu");
+- dodana definicija ($constpref.'_STOPFORUMSPAM_ACTION','Ustavi vsiljeno pošto na forumu');
+- dodana define($constpref.'_STOPFORUMSPAM_ACTIONDSC','Preverja podatke POST proti pošiljateljem neželene pošte, registriranim v bazi podatkov www.stopforumspam.com. Zahteva php CURL lib.');
+
+
+/install/language/english/install.php
+- dodano define("FILTER_FUNCTIONS", "Funkcije filtra");
+
+/language/english/global.php
+- dodano define('_DBDATESTRING', 'Y-m-d');
+- dodano define('_DBTIMESTRING', 'H:i:s');
+- dodano define('_DBTIMESTAMPSTRING', 'Y-m-d H:i:s');
+
+/language/english/pmsg.php
+- dodano define('_MD_PM_READ', 'Že prebrano');
+
+/modules/system/language/english/admin.php
+- dodan define("_AM_SYSTEM_UNINSTALL","Odstrani");
+
+GLEJ ŠE:
+/modules/profile/docs/lang_diff.txt
+
+===============================
+2011/11/17: Različica 2.5.4
+===============================
+
+/Frameworks/moduleclasses/moduleadmin/language/english/main.php
+_AM_MODULEADMIN_CONFIG_DB
+_AM_MODULEADMIN_CONFIG_ADMIN
+
+===============================
+2011/10/10: Različica 2.5.4 RC
+===============================
+
+NOVE DATOTEKE:
+modules/pm/language/english/help/help.html
+modules/profile/language/english/help/help.html
+modules/protector/language/english/help/help.html
+
+DODANO/IZBRISANO DEFINIRA
+
+/language/english/pmsg.php
+delete define('_MD_PM_READ', 'Že prebrano');
+
+/language/english/user.php
+- dodano define('_US_SKYPE', 'Skype');
+- dodano define('_US_FACEBOOK', 'Facebook');
+
+/modules/pm/language/english/main.php
+- dodano define("_MD_PM_RECEIVE", "RECEIVE");
+- dodano define("_MD_PM_POST","POST");
+- dodano define("_MD_PM_READBOX", "READBOX");
+- izbrisano define("_MD_PM_RSAVEBOX","Receive_SAVEBOX");
+- dodano define("_MD_PM_SENTBOX", "SENTBOX");
+- izbrisano define("_MD_PM_PSAVEBOX","Post_SAVEBOX");
+- izbrisano define("_MD_PM_SAVED","Shranjeno uspešno");
+- izbrisano define("_MD_PM_TOC","Od: ");
+- dodano define("_MD_PM_UID", "ID pošiljatelja");
+
+/language/english/findusers.php
+- dodano define('_MA_USER_FACEBOOK', 'Facebook povezava'); //NAREDITI
+- dodano define('_MA_USER_SKYPE', 'Skype Link');//OPRAVITI
+
+/modules/pm/language/english/modinfo.php
+- dodan define("_MI_PM_ABOUT", "O");
+
+/modules/profile/language/english/admin.php
+- dodan define('_PROFILE_AM_ACTION', 'Dejanje');
+
+/modules/profile/language/english/modinfo.php
+- dodan define("_PROFILE_MI_ABOUT", "O");
+- dodano define("_PROFILE_MI_HOME", "Domača stran");
+
+
+/modules/system/language/english/admin/preferences.php
+- izbrisano define("_AM_SYSTEM_PREFERENCES_NAV_MD_AM_GENERAL","Splošne nastavitve");
+- izbrisano define("_AM_SYSTEM_PREFERENCES_NAV_MD_AM_USERSETTINGS","Nastavitve uporabniških informacij");
+- izbrisano define("_AM_SYSTEM_PREFERENCES_NAV_MD_AM_METAFOOTER","Meta oznake in noga");
+- izbrisano define("_AM_SYSTEM_PREFERENCES_NAV_MD_AM_CENSOR","Možnosti cenzure besed");
+- izbrisano define("_AM_SYSTEM_PREFERENCES_NAV_MD_AM_SEARCH","Možnosti iskanja");
+- ​​izbrisano define("_AM_SYSTEM_PREFERENCES_NAV_MD_AM_MAILER","Nastavitev e-pošte");
+- izbrisano define("_AM_SYSTEM_PREFERENCES_NAV_MD_AM_AUTHENTICATION","Možnosti avtentikacije");*/
+- izbrisano define("_AM_SYSTEM_PREFERENCES_NAV_TIPS_MD_AM_GENERAL","A faire");
+- izbrisano define("_AM_SYSTEM_PREFERENCES_NAV_TIPS_MD_AM_USERSETTINGS","Pošteno");
+- izbrisano define("_AM_SYSTEM_PREFERENCES_NAV_TIPS_MD_AM_METAFOOTER","Pošteno");
+- izbrisano define("_AM_SYSTEM_PREFERENCES_NAV_TIPS_MD_AM_CENSOR","A faire");
+- izbrisano define("_AM_SYSTEM_PREFERENCES_NAV_TIPS_MD_AM_SEARCH","Pošteno");
+- izbrisano define("_AM_SYSTEM_PREFERENCES_NAV_TIPS_MD_AM_MAILER","A faire");
+- izbrisano define("_AM_SYSTEM_PREFERENCES_NAV_TIPS_MD_AM_AUTHENTICATION","Pošteno");
+- izbrisano define("_MD_AM_LOADINGIMG", "Prikaži nalaganje ... slike?");
+- izbrisano define("_MD_AM_CHNGUTHEME", "Spremeni temo vseh uporabnikov");
+
+/modules/system/language/english/admin/users.php
+- dodan define("_AM_SYSTEM_USERS_ACCEPT_EMAIL","Sprejmi e-pošto od skrbnika");
+
+- izbrisano define("_AM_SYSTEM_USERS_NAV_MANAGER","Upravitelj uporabnikov");
+- izbrisano define("_AM_SYSTEM_USERS_USERPOST","Uporabniške objave");
+- izbrisano define("_AM_SYSTEM_USERS_STORIES","Zgodbe");
+- izbrisano define("_AM_SYSTEM_USERS_COMMENTS","Komentarji");
+- deleted define("_AM_SYSTEM_USERS_PTBBTSDIYT","Pritisnite spodnji gumb za sinhronizacijo podatkov, če menite, da zgornji podatki o objavah uporabnikov ne kažejo dejanskega stanja");
+- izbrisano define("_AM_SYSTEM_USERS_CNGTCOM","Ni bilo mogoče dobiti vseh komentarjev");
+- deleted define("_AM_SYSTEM_USERS_CNGTST","Ni bilo mogoče pridobiti vseh zgodb");
+- izbrisano define("_AM_SYSTEM_USERS_LIST", "Seznam");
+- izbrisano define("_AM_SYSTEM_USERS_USERPOST","Uporabniške objave");
+- izbrisano define("_AM_SYSTEM_USERS_STORIES","Zgodbe");
+- izbrisano define("_AM_SYSTEM_USERS_COMMENTS","Komentarji");
+- deleted define("_AM_SYSTEM_USERS_PTBBTSDIYT","Pritisnite spodnji gumb za sinhronizacijo podatkov, če menite, da zgornje informacije o objavah uporabnikov ne kažejo dejanskega stanja");
+- izbrisano define("_AM_SYSTEM_USERS_CNGTCOM","Ni bilo mogoče dobiti vseh komentarjev");
+- izbrisano define("_AM_SYSTEM_USERS_CNGTST","Ni bilo mogoče dobiti vseh zgodb");
+- izbrisano define("_AM_SYSTEM_USERS_LIST", "Seznam");
+
+xoops_lib/modules/protector/language/english/admin.php
+- dodan define("_AM_ADV_REGISTERGLOBALS2","in vanjo postavi spodnjo vrstico:");
+
+SPREMENJENE DATOTEKE:
+
+/modules/system/language/english/admin/users.php (Mamba)/
+/language/english/mail_template/activated.tpl
+/language/english/mail_template/adminactivate.tpl
+/language/english/mail_template/lostpass1.tpl
+/language/english/mail_template/lostpass2.tpl
+/language/english/mail_template/register.tpl
+/language/english/mail_template/welcome.tpl
+/modules/system/language/english/admin/avatars.php
+/modules/system/language/english/admin/banners.php
+/modules/system/language/english/admin/blocksadmin.php
+/modules/system/language/english/admin/comments.php
+/modules/system/language/english/admin/preferences.php
+/modules/system/language/english/admin/userrank.php
+/modules/system/language/english/admin/users.php
+/modules/system/language/english/help/mailusers.html
+/modules/system/language/english/help/preferences.html
+/modules/system/language/english/admin.php
+/modules/system/language/english/blocks.php
+/modules/system/language/english/modinfo.php
+/modules/system/themes/default/language/english/admin.php
+/modules/system/themes/zetadigme/language/english/admin.php
+/themes/suico/language/english/main.php
+/themes/zetagenesis/language/english/main.php
+
+
+===============================
+2011/10/05: Različica 2.5.4 beta
+===============================
+- posodobljenih več angleških prevodov (DCrussader/Mamba)
+- izbrisano language/english/calendar.php _CAL_DEF_DATE_FORMAT
+- izbrisano language/english/calendar.php _CAL_TT_DATE_FORMAT
+- izbrisani moduli/system/language/english/admin/users.php _AM_SYSTEM_USERS_NAV_MANAGER
+- izbrisani moduli/system/language/english/admin/preferences.php _MD_AM_LOADINGIMG
+- izbrisani moduli/system/language/english/admin/preferences.php _MD_AM_CHNGUTHEME
+- izbrisani moduli/pm/language/english/admin/main.php _MD_PM_RECEIVE, _MD_PM_POST, _MD_PM_READBOX, _MD_PM_RSAVEBOX, _MD_PM_SENTBOX, _MD_PM_PSAVEBOX, _MD_PM_SAVED, _MD_PM_TOC
+- dodano /modules/profile/language/english/admin.php _PROFILE_AM_ACTION
+- dodan /modules/profile/language/english/main.php _PROFILE_MI_ABOUT
+- dodan /modules/profile/language/english/main.php _PROFILE_MI_HOME
+- dodano /modules/pm/language/english/modinfo.php _MI_PM_ABOUT
+- dodani moduli/system/language/english/admin/users.php _AM_SYSTEM_USERS_FACEBOOK, _AM_SYSTEM_USERS_SKYPE
+- dodan language/english/user.php _US_SKYPE, _US_FACEBOOK
+
+xoops_lib/modules/protector/language/english/modinfo.php
+- dodana definicija ($constpref.'_STOPFORUMSPAM_ACTION','Ustavi vsiljeno pošto na forumu');
+- dodana define($constpref.'_STOPFORUMSPAM_ACTIONDSC','Preverja podatke POST proti pošiljateljem neželene pošte, registriranim v bazi podatkov www.stopforumspam.com. Zahteva php CURL lib.');
+
+
+
+===============================
+2011/09/06: Različica 2.5.2 RC
+===============================
+ - dodan jezik/angleščina/misc.php _MSC_KLIK_NA_ODPRTO_SLIKO, _MSC_RESIZED_IMAGE, _MSC_ORIGINAL_SLIKA
+ - dodan language/english/pmsg.php _MD_PM_SURE_TO_DELETE, _MD_PM_READ
+ - dodani moduli/pm/language/english/admin/main.php _MD_PM_READ, _MD_PM_SUBJECT_ICONS
+ - modules\system/language/english/admin/tplsets.php _AM_SYSTEM_TEMPLATES_SET
+ - odstranjeni moduli/sistem/teme/default/language/english/admin/admin.php _OXYGEN_XOOPSENGINE
+ - odstranjeni moduli/system/language/english/admin/blocksadmin.php _AM_SYSTEM_BLOCKS_SAVE
+ - dodan jezik/angleščina/koledar.php _CAL_DEF_DATE_FORMAT
+ - dodan jezik/angleščina/koledar.php _CAL_TT_DATE_FORMAT
+
+===============================
+2011/03/15: Različica 2.5.1 RC
+===============================
+
+Dodane jezikovne konstante:
+  modules/system/language/english/admin/images.php _AM_SYSTEM_IMAGES_URL
+  modules/system/themes/default/language/english/admin/admin.php _OXYGEN_XOOPSENGINE
+
+Konstante spremenjenega jezika:
+  modules/system/themes/default/language/english/admin/admin.php _OXYGEN_ABOUT_TEXT, _OXYGEN_WEBSITE
+  modules/system/language/english/helper/help_center.html, modulesadmin.html
+
+Odstranjene jezikovne konstante:
+  modules/system/themes/default/language/english/admin/admin.php _OXYGEN_XGIFTSHOP, _OXYGEN_XDONATIONS, _OXYGEN_XDONATIONS_TEXT, _OXYGEN_KEY, _OXYGEN_LICENSE, _OXYGEN_SOURCEFORGE_TEXT, _OXYGEN_POWERED_BY
+  modules/system/themes/default/language/english/admin/admin.php _OXYGEN_XGIFTSHOP, _OXYGEN_XDONATIONS, _OXYGEN_XDONATIONS_TEXT, _OXYGEN_KEY, _OXYGEN_LICENSE, _OXYGEN_SOURCEFORGE_TEXT, _OXYGEN_POWERED_BY
