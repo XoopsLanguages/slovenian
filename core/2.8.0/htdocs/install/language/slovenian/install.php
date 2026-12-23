@@ -208,3 +208,12 @@ define('_WEBSITE_CENSOR_REPLACE', 'Ups');
 // 2.7.1
 define('MISSING_REQUIRED_EXTENSIONS', 'Required PHP extensions are missing');
 define('MISSING_REQUIRED_EXTENSIONS_MSG', 'XOOPS cannot be installed because the following mandatory PHP extension(s) are not available: %s. Enable them in your PHP configuration (php.ini) and restart your web server, then reload this page.');
+
+// ---- scaffolded for [slovenian] from english/htdocs/install/language/english/install.php ----
+define('ADMIN_SHOW_PASSWORDS', 'Pokaži gesla');
+define('ADMIN_HIDE_PASSWORDS', 'Skrij gesla');
+define('ERR_PASSWORD_CHARACTER', 'Geslo vsebuje znak, ki ga ni mogoče uporabiti.');
+define('TOGGLE_NAVIGATION', 'Preklopi navigacijo');
+
+// XOOPS 2.8.0
+define('ERR_LIBRARIES_NOT_INSTALLED', 'Knjižnice XOOPS niso nameščene v tej mapi: manjka vendor/autoload.php ali knjižnica XMF. Uporabite izdajni paket, ki jih vsebuje, ali v korenski mapi izvorne kode zaženite "composer install".');

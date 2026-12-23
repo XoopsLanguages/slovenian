@@ -47,3 +47,8 @@ define('_BANNERS_NO_FLASH', '>Opravičujemo se, datoteke Flash (.swf) niso več 
 
 //2.7.1 backfilled translations
 define('_BANNERS_LOGGEDOUT', 'Odjavljeno iz oglasne plošče');
+
+// ---- scaffolded for [slovenian] from english/htdocs/language/english/banners.php ----
+define('_BANNERS_LOGOUT_CONFIRM', 'Se želite odjaviti iz odjemalskega območja pasic?');
+define('_BANNERS_LOGGED_OUT', 'Odjavili ste se iz odjemalskega območja pasic.');
+define('_BANNERS_SEND_STATS_CONFIRM', 'Želite statistiko pasice %d poslati na e-poštni naslov vašega računa?');

@@ -63,3 +63,7 @@ define('_AM_SYSTEM_MAINTENANCE_CHOICE2', 'Preveri tabelo(e)');
 define('_AM_SYSTEM_MAINTENANCE_CHOICE4', 'Analiziraj tabelo(e)');
 define('_AM_SYSTEM_MAINTENANCE_DUMP_RECORDS', 'zapis(i)');
 define('_AM_SYSTEM_MAINTENANCE_CHOICE1', 'Optimiziraj tabelo(e)');
+
+// ---- scaffolded for [slovenian] from english/htdocs/modules/system/language/english/admin/maintenance.php ----
+define('_AM_SYSTEM_MAINTENANCE_DUMP_DIR_UNSAFE', 'Imenika za izvoze ni bilo mogoče ustvariti ali zaščititi, zato izvoz ni bil zapisan.');
+define('_AM_SYSTEM_MAINTENANCE_DUMP_CHMOD_FAILED', 'Izvoz je bil zapisan, vendar njegovih dovoljenj ni bilo mogoče omejiti na lastnika (0600). Preverite datoteko, preden jo pustite na strežniku.');

@@ -129,3 +129,7 @@ define('_MODERN_MOD_LINKS', 'Povezave');
 
 // -- Charts: Dataset Labels --
 define('_MODERN_ITEMS', 'Elementi');
+
+// ---- scaffolded for [slovenian] from english/htdocs/modules/system/themes/modern/language/english/main.php ----
+define('_MODERN_COMPOSER_ADVISORIES_NONE', 'Nobeno objavljeno varnostno opozorilo ne zadeva nameščene različice (preverjeno prek Packagista).');
+define('_MODERN_COMPOSER_ADVISORIES_UNAVAILABLE', 'Preverjanje varnostnih opozoril ni na voljo.');

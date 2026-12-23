@@ -37,3 +37,6 @@ define('_CONTINUE', 'Nadaljuj');
 define('XOOPS_ERROR_ENCOUNTERED', 'Napaka');
 define('XOOPS_ERROR_SEE_BELOW', 'Za sporočila glejte spodaj.');
 define('_FILE_ACCESS_ERROR', 'Ni bilo mogoče dostopati do datoteke %s');
+
+// ---- scaffolded for [slovenian] from english/upgrade/language/english/upgrade.php ----
+define('_TOGGLE_NAVIGATION', 'Preklopi navigacijo');

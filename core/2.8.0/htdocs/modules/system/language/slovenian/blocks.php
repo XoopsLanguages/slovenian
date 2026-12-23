@@ -48,3 +48,13 @@ define('_MB_SYSTEM_WAITING_CONTENT_DEPRECATED', "Blok 'Čakajoča vsebina' je za
 
 //2.7.1 backfilled translations
 define('_MB_SYSTEM_BLOCK_HEIGHT', 'Višina bloka (vrstice)');
+
+// XOOPS 2.8.0
+define('_MB_SYSTEM_LANGUAGE_SWITCHER', 'Jezik');
+define('_MB_SYSTEM_LANGUAGE_DISPLAY', 'Prikaz jezikov');
+define('_MB_SYSTEM_LANGUAGE_FLAGS', 'Mreža zastav');
+define('_MB_SYSTEM_LANGUAGE_BOTH', 'Zastave in izvirna imena');
+define('_MB_SYSTEM_LANGUAGE_NAMES', 'Samo izvirna imena');
+define('_MB_SYSTEM_LANGUAGE_DROPDOWN', 'Spustni seznam');
+define('_MB_SYSTEM_LANGUAGE_COLUMNS', 'Stolpci (1–12)');
+define('_MB_SYSTEM_LANGUAGE_SIZE', 'Širina zastave v slikovnih pikah (16–48)');

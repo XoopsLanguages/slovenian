@@ -123,3 +123,21 @@ define('_US_DESCRIPTIONMAX', 'Maksimalna dolžina: %s');
 
 // XOOPS 2.7.3
 define('_US_SURETOLOGOUT', 'Ali ste prepričani, da se želite odjaviti?');
+
+// ---- scaffolded for [slovenian] from english/htdocs/language/english/user.php ----
+define('_US_PWDBADCHAR', 'Geslo vsebuje znak, ki ga ni mogoče uporabiti.');
+define('_US_PWDTOOLONG', 'Geslo presega največjo dolžino.');
+define('_US_FORGETDEVICES', 'Pozabi zapomnjene naprave');
+define('_US_FORGETDEVICES_CONFIRM', 'Želite ustaviti samodejno prijavo na vseh napravah, ki si zapomnijo ta račun? Vsaka od njih bo ob naslednji prijavi zahtevala vaše geslo. Seje, ki so že odprte na drugih napravah, ostanejo odprte do izteka; spremenite geslo, če jih želite prekiniti tudi te.');
+define('_US_FORGETDEVICES_DONE', 'Vaše zapomnjene naprave so bile pozabljene. Vsaka od njih bo ob naslednji prijavi zahtevala vaše geslo.');
+define('_US_FORGETDEVICES_FAILED', 'Vaših zapomnjenih naprav ni bilo mogoče pozabiti. Poskusite znova pozneje.');
+define('_US_REMEMBER_NOT_CLEARED', 'Zapomnjene prijave na tej napravi ni bilo mogoče izbrisati na strežniku. Njen lastnik jo lahko ustavi z možnostjo »Pozabi zapomnjene naprave« v nastavitvah svojega računa.');
+define('_US_LOGOUT_UNCONFIRMED', 'Ta naprava je odjavljena, vendar spletno mesto ni moglo potrditi, da je bila njena zapomnjena prijava preklicana. Če menite, da je bil piškotek kopiran, uporabite možnost »Pozabi zapomnjene naprave« ali spremenite geslo.');
+define('_US_REMEMBER_NOT_SAVED', 'Prijavljeni ste, vendar si te naprave ni bilo mogoče zapomniti. Ob naslednji prijavi boste morali vnesti geslo.');
+
+// XOOPS 2.8.0
+define('_US_GROUP_ADMIN', 'Spletni skrbniki');
+define('_US_GROUP_USERS', 'Registrirani uporabniki');
+define('_US_GROUP_ANONYMOUS', 'Anonimni uporabniki');
+define('_US_LANGUAGE', 'Jezik');
+define('_US_LANGUAGE_DESC', 'Izberite jezik, ki se uporablja za vaš račun.');

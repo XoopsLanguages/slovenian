@@ -43,3 +43,6 @@ define('_CM_COMNOCOM', 'Onemogoči komentarje');
 define('_CM_USER', 'Ime');
 define('_CM_EMAIL', 'E-pošta');
 define('_CM_URL', 'Spletno mesto');
+
+// ---- scaffolded for [slovenian] from english/htdocs/language/english/comment.php ----
+define('_CM_COMPOSTNG', 'Komentarja ni bilo mogoče shraniti.');

@@ -276,3 +276,11 @@ if (!defined('_TEXT_DIRECTION')) {
 if (!defined('_RTL')) {
     define('_RTL', _TEXT_DIRECTION === 'rtl' ? '1' : '0');
 }
+
+// ---- scaffolded for [slovenian] from english/htdocs/language/english/global.php ----
+define('_SHOW_PASSWORD', 'Pokaži geslo');
+define('_HIDE_PASSWORD', 'Skrij geslo');
+define('_XOBJ_ERR_LEVEL_UNREADABLE', 'Račun ni bil shranjen: njegove trenutne ravni ni bilo mogoče prebrati. Poskusite znova.');
+define('_XOBJ_ERR_LEVEL_DEVICES', 'Račun ni bil aktiviran: njegovih zapomnjenih naprav ni bilo mogoče pozabiti. Poskusite znova.');
+define('_XOBJ_ERR_LEVEL_CHANGED', 'Račun ni bil shranjen: njegovo raven je medtem spremenil nekdo drug. Znova naložite račun in poskusite znova.');
+define('_XOBJ_ERR_LEVEL_NOT_SAVED', 'Računa ni bilo mogoče shraniti.');

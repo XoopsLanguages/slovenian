@@ -148,3 +148,6 @@ define('_AM_SYSTEM_USERS_USERSFOUND', 'Najdenih %s uporabnikov');
 
 //2.7.4
 define('_AM_SYSTEM_USERS_NO_SUCH_USER', 'Ni takega uporabnika');
+
+// ---- scaffolded for [slovenian] from english/htdocs/modules/system/language/english/admin/users.php ----
+define('_AM_SYSTEM_USERS_INVALID_EMAIL', 'E-poštni naslov ni veljaven');
